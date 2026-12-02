@@ -570,10 +570,11 @@ private theorem exists_box_and_lines :
     · change score b 4 f = _
       exact (s 4 b f).trans hbf
 
-/-- Twelve points on the rectangular hyperbola in planar general position,
-with no five having ten distinct circumradii, in the original problem's definitions. -/
-theorem twelve_point_obstruction :
-    ∃ X : Finset ℝ², X.card = 12 ∧ InGeneralPosition (X : Set ℝ²) ∧
+/-- A signed witness. Recording its indexing also gives a sharpness witness
+on the positive branch. -/
+theorem signed_twelve_witness :
+    ∃ (x : Fin 6 → ℝ) (X : Finset ℝ²), Box x ∧
+      X = Finset.univ.image (fun i : Label => point (parameter x i)) ∧ X.card = 12 ∧ InGeneralPosition (X : Set ℝ²) ∧
       (∀ p ∈ X, p 0 * p 1 = 1) ∧
       ∀ Y ⊆ X, Y.card = 5 → ¬ Erdos827.HasDistinctCircumradii Y := by
   classical
@@ -581,7 +582,7 @@ theorem twelve_point_obstruction :
   let z : Label → ℝ² := fun i => point (parameter x i)
   let X := Finset.univ.image z
   have hinj : Function.Injective z := point_injective.comp (parameter_inj hx)
-  refine ⟨X, ?_, ?_, ?_, ?_⟩
+  refine ⟨x, X, hx, rfl, ?_, ?_, ?_, ?_⟩
   · rw [Finset.card_image_of_injective _ hinj]
     decide
   · have hgp := inGeneralPosition_range (parameter x) (parameter_ne_zero hx) (four_product_ne hx)
@@ -611,6 +612,45 @@ theorem twelve_point_obstruction :
       (fun h => hd (Finset.map_injective g (by simpa [mapped] using h))) _ (circle i j k)
     rw [he]
     exact circle p q r
+
+/-- Twelve points on the rectangular hyperbola in planar general position,
+with no five having ten distinct circumradii, in the original problem's definitions. -/
+theorem twelve_point_obstruction :
+    ∃ X : Finset ℝ², X.card = 12 ∧ InGeneralPosition (X : Set ℝ²) ∧
+      (∀ p ∈ X, p 0 * p 1 = 1) ∧
+      ∀ Y ⊆ X, Y.card = 5 → ¬ Erdos827.HasDistinctCircumradii Y := by
+  obtain ⟨_,X,-,-,hX⟩ := signed_twelve_witness
+  exact ⟨X,hX⟩
+
+/-- The six points with positive parameter alone already obstruct a rainbow five. -/
+theorem six_positive_obstruction :
+    ∃ S : Finset ℝ², S.card = 6 ∧ InGeneralPosition (S : Set ℝ²) ∧
+      (∀ p ∈ S, 0 < p 0 ∧ p 0 * p 1 = 1) ∧
+      ∀ Y ⊆ S, Y.card = 5 → ¬ Erdos827.HasDistinctCircumradii Y := by
+  classical
+  obtain ⟨x,X,hx,hX,-,hgp,hconic,hbad⟩ := signed_twelve_witness
+  let z (i : Fin 6) := point (parameter x (i,true))
+  let S := Finset.univ.image z
+  have hSX : S ⊆ X := by
+    intro p hp
+    obtain ⟨i,-,rfl⟩ := Finset.mem_image.mp hp
+    rw [hX]
+    exact Finset.mem_image.mpr ⟨(i,true),Finset.mem_univ _,rfl⟩
+  have hsub : (S : Set ℝ²) ⊆ X := hSX
+  refine ⟨S, ?_, ?_, ?_, fun Y hY => hbad Y (hY.trans hSX)⟩
+  · have hi : Function.Injective z := by
+      intro a b he
+      exact congrArg Prod.fst (parameter_inj hx (point_injective he))
+    rw [Finset.card_image_of_injective _ hi]
+    decide
+  · refine ⟨?_, fun T hT => hgp.2 T (hT.trans hsub)⟩
+    intro a ha b hb c hc
+    exact hgp.1 (hsub ha) (hsub hb) (hsub hc)
+  · intro p hp
+    refine ⟨?_,hconic p (hSX hp)⟩
+    obtain ⟨i,-,rfl⟩ := Finset.mem_image.mp hp
+    change 0 < Real.sqrt (x i)
+    exact Real.sqrt_pos.2 (box_pos hx i)
 
 /-- Every cardinality with the universal five-point property is at least thirteen. -/
 theorem thirteen_le_of_universal {m : ℕ}
@@ -826,3 +866,4 @@ end E827
 #print axioms E827.twelve_point_obstruction
 #print axioms E827.thirteen_le_of_universal
 #print axioms E827.thirteen_le_n_five
+#print axioms E827.six_positive_obstruction

@@ -1,0 +1,8 @@
+271359 budget 988289273325 through 274536 seconds 90.31
+274537 budget 988247471313 through 277763 seconds 77.11
+277764 budget 988290689208 through 281016 seconds 48.86
+281017 budget 988299768637 through 284304 seconds 58.16
+284305 budget 988318046868 through 287626 seconds 89.44
+287627 budget 988292076815 through 290994 seconds 91.97
+290995 budget 988303823555 through 294398 seconds 68.82
+294399 () Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None) 111.03

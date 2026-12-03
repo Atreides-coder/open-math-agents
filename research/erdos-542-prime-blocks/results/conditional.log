@@ -1,0 +1,4 @@
+328683 (662, 328683) budget 988067251700 seconds 63.16
+500015 (200006, 300009, 500015) Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None) 161.66
+500015 (200006, 300009, 500015) Time limit reached. (HiGHS Status 13: model_status is Time limit reached; primal_status is None) 138.4
+310015 (124006, 186009, 310015) budget 988332054521 seconds 56.78

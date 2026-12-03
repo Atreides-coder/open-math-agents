@@ -1,0 +1,2020 @@
+{
+  "format": 1,
+  "root": "Erdos827Thirteen",
+  "formal_conjectures": "9097e2f90e66d2f6244209cb1c07f7120d17ec53",
+  "lean_toolchain": "leanprover/lean4:v4.33.1",
+  "replay_sha256": "460cd991fd1be0aca696923d908f282c97f92d929a1b61747c2ed1cf4dd6179d",
+  "modules": [
+    {
+      "name": "E827UpperOrderGlobalTypes",
+      "imports": [
+        "Mathlib.Data.Real.Basic",
+        "Std.Sat.CNF.Basic"
+      ],
+      "sha256": "6ee6046fedbd42df0b1163971bc3ad2fe687d69cf7f1be3074db29af63e47041"
+    },
+    {
+      "name": "E827UpperOrderGlobalLookup",
+      "imports": [
+        "E827UpperOrderGlobalTypes"
+      ],
+      "sha256": "c4febc8dc794af0a50fd855c22fa4314a3e1dc8b0edea0ab18c36e7452d21d79"
+    },
+    {
+      "name": "E827UpperOrderGlobalRules",
+      "imports": [
+        "E827UpperOrderGlobalLookup"
+      ],
+      "sha256": "956a85fb047bf19e6314c49ed2c14495fdca8e370702a757eb519c40980c5acf"
+    },
+    {
+      "name": "E827UpperOrderGlobalBlock",
+      "imports": [
+        "E827UpperOrderGlobalRules"
+      ],
+      "sha256": "1fa14f8528de35e4976889399008fef6471fa1a8b6ae02f0403d467a7968d442"
+    },
+    {
+      "name": "E827UpperOrderGlobalReasons",
+      "imports": [
+        "E827UpperOrderGlobalRules"
+      ],
+      "sha256": "8195d9165c589383ba2ce448fe4ab6699e3c363f1f59d0972a541f70f3a1e032"
+    },
+    {
+      "name": "E827UpperOrderGlobalSATData",
+      "imports": [
+        "Std.Sat.CNF.Basic"
+      ],
+      "sha256": "1fa1cb15e134882362aa7bf66e687d474395a7b841935ef69353b100e28ce48c"
+    },
+    {
+      "name": "E827UpperOrderGlobalChecks",
+      "imports": [
+        "E827UpperOrderGlobalBlock",
+        "E827UpperOrderGlobalReasons",
+        "E827UpperOrderGlobalSATData"
+      ],
+      "sha256": "976a86e8b7023233632f72b64b9985ae20474992c01f216d5b43fe73089767a1"
+    },
+    {
+      "name": "E827UpperOrderGlobalRUPTypes",
+      "imports": [
+        "Init.Classical"
+      ],
+      "sha256": "fa4171b97dce7ca676c8e3c8a971d71ff1983813d87eb73da04a643267dd69bd"
+    },
+    {
+      "name": "E827UpperOrderGlobalRUPBase",
+      "imports": [
+        "E827UpperOrderGlobalRUPTypes",
+        "E827UpperOrderGlobalSATData"
+      ],
+      "sha256": "9b6bc0702a9b42e0a21354353985dc1f0ab3bbf507f1596e110cc9581b61bcbc"
+    },
+    {
+      "name": "E827UpperOrderGlobalRUPD0",
+      "imports": [
+        "E827UpperOrderGlobalRUPTypes"
+      ],
+      "sha256": "93022c35e51aa7e12d9a3bb7d31521436cea350e2e9483f76ea079922d137b20"
+    },
+    {
+      "name": "E827UpperOrderGlobalRUPD1",
+      "imports": [
+        "E827UpperOrderGlobalRUPTypes"
+      ],
+      "sha256": "754023c7e5592ed123fb0558d968e0dd10ab19d2a252cc3b9496ef3cf3817647"
+    },
+    {
+      "name": "E827UpperOrderGlobalRUPD2",
+      "imports": [
+        "E827UpperOrderGlobalRUPTypes"
+      ],
+      "sha256": "14becdd8e8eaa59b52af0877ea0cad331d75b2518ddcccabe2046516d2201f0d"
+    },
+    {
+      "name": "E827UpperOrderGlobalRUPD3",
+      "imports": [
+        "E827UpperOrderGlobalRUPTypes"
+      ],
+      "sha256": "50c40a542c8a2a30ca9b9136632229db2692f0d75d1ecd127bf0fa381b1ea57c"
+    },
+    {
+      "name": "E827UpperOrderGlobalRUPD4",
+      "imports": [
+        "E827UpperOrderGlobalRUPTypes"
+      ],
+      "sha256": "9d5a5431dea28692418c21b84acbaace27e4c999c0d83e5b6f605ec163a83973"
+    },
+    {
+      "name": "E827UpperOrderGlobalRUPD5",
+      "imports": [
+        "E827UpperOrderGlobalRUPTypes"
+      ],
+      "sha256": "acbb2d67e300b579e6db9b4d62cda70a43ade7c9f439ccec454afbf5f989d312"
+    },
+    {
+      "name": "E827UpperOrderGlobalRUPD6",
+      "imports": [
+        "E827UpperOrderGlobalRUPTypes"
+      ],
+      "sha256": "e3259f7af01687a50839581f9d18b86a2e0c44c62e99c66e99666c70772ce0ad"
+    },
+    {
+      "name": "E827UpperOrderGlobalRUPD7",
+      "imports": [
+        "E827UpperOrderGlobalRUPTypes"
+      ],
+      "sha256": "e894a5ebed96063dda3bdb55b149712b455a052eabad223f59cbd2dd5797c985"
+    },
+    {
+      "name": "E827UpperOrderGlobalRUPD8",
+      "imports": [
+        "E827UpperOrderGlobalRUPTypes"
+      ],
+      "sha256": "9fd65c2cc57ed74846b9355e0c7007d98778764cc9555c35e52dcca062a9d72b"
+    },
+    {
+      "name": "E827UpperOrderGlobalRUPD9",
+      "imports": [
+        "E827UpperOrderGlobalRUPTypes"
+      ],
+      "sha256": "240100cca83c901bf5d667c09c8aa2cc4dc470ec19211286b10b53e7d6761c4a"
+    },
+    {
+      "name": "E827UpperOrderGlobalRUPD10",
+      "imports": [
+        "E827UpperOrderGlobalRUPTypes"
+      ],
+      "sha256": "d39e6bec50db3289e02878e9efb88e83dec114c4121c5b49426c121efc268570"
+    },
+    {
+      "name": "E827UpperOrderGlobalRUPD11",
+      "imports": [
+        "E827UpperOrderGlobalRUPTypes"
+      ],
+      "sha256": "5bc0e1bd8e39a412a0fc329c5a366803b2a52a5527e888acc8395dd99e54ca57"
+    },
+    {
+      "name": "E827UpperOrderGlobalRUPD12",
+      "imports": [
+        "E827UpperOrderGlobalRUPTypes"
+      ],
+      "sha256": "31de265c0548b146ca270fe08523ae2e7dedc0d962c4cf66d416401020b3208a"
+    },
+    {
+      "name": "E827UpperOrderGlobalRUPD13",
+      "imports": [
+        "E827UpperOrderGlobalRUPTypes"
+      ],
+      "sha256": "029a8a2313370d1c021d41bd2701c43a2277e5fd629151953646c9bac68f0a01"
+    },
+    {
+      "name": "E827UpperOrderGlobalRUPD14",
+      "imports": [
+        "E827UpperOrderGlobalRUPTypes"
+      ],
+      "sha256": "7eb7f7001a17eaffa8608b38d3f0146ac90c0cbefbd168cec4bcb1d01bf239c7"
+    },
+    {
+      "name": "E827UpperOrderGlobalRUPD15",
+      "imports": [
+        "E827UpperOrderGlobalRUPTypes"
+      ],
+      "sha256": "3a647114c40572ca38263f3e71138308fb0c0fc51e8fa656e995b148d293b413"
+    },
+    {
+      "name": "E827UpperOrderGlobalRUPD16",
+      "imports": [
+        "E827UpperOrderGlobalRUPTypes"
+      ],
+      "sha256": "9ec205b8569385d8719718c6295797ee5e6728f2fe28c8470d82472109f15b57"
+    },
+    {
+      "name": "E827UpperOrderGlobalRUPD17",
+      "imports": [
+        "E827UpperOrderGlobalRUPTypes"
+      ],
+      "sha256": "c2238c06f0d1e48d34f21f1029b861ddedb6654497fdfc34f365956a7cee3bcb"
+    },
+    {
+      "name": "E827UpperOrderGlobalRUPD18",
+      "imports": [
+        "E827UpperOrderGlobalRUPTypes"
+      ],
+      "sha256": "59c01be4e94c3c9253de78954cbbe3b3fbf21d4a6b8a1a5e0e2a2cffbccd7a62"
+    },
+    {
+      "name": "E827UpperOrderGlobalRUPD19",
+      "imports": [
+        "E827UpperOrderGlobalRUPTypes"
+      ],
+      "sha256": "1ae7df10f3d4040752bcac7f72d4e46973e2fbfa1098b4ec53455a2d0f1a44e9"
+    },
+    {
+      "name": "E827UpperOrderGlobalRUPD20",
+      "imports": [
+        "E827UpperOrderGlobalRUPTypes"
+      ],
+      "sha256": "7515518f3ba18b655408d3f10dc7ae5661bc1132d211f4042c6ce8d06b35df0e"
+    },
+    {
+      "name": "E827UpperOrderGlobalRUP",
+      "imports": [
+        "E827UpperOrderGlobalRUPBase",
+        "E827UpperOrderGlobalRUPD0",
+        "E827UpperOrderGlobalRUPD1",
+        "E827UpperOrderGlobalRUPD2",
+        "E827UpperOrderGlobalRUPD3",
+        "E827UpperOrderGlobalRUPD4",
+        "E827UpperOrderGlobalRUPD5",
+        "E827UpperOrderGlobalRUPD6",
+        "E827UpperOrderGlobalRUPD7",
+        "E827UpperOrderGlobalRUPD8",
+        "E827UpperOrderGlobalRUPD9",
+        "E827UpperOrderGlobalRUPD10",
+        "E827UpperOrderGlobalRUPD11",
+        "E827UpperOrderGlobalRUPD12",
+        "E827UpperOrderGlobalRUPD13",
+        "E827UpperOrderGlobalRUPD14",
+        "E827UpperOrderGlobalRUPD15",
+        "E827UpperOrderGlobalRUPD16",
+        "E827UpperOrderGlobalRUPD17",
+        "E827UpperOrderGlobalRUPD18",
+        "E827UpperOrderGlobalRUPD19",
+        "E827UpperOrderGlobalRUPD20"
+      ],
+      "sha256": "28f9ddc9f41312f336a919a650be25520dfcf65fdd3c07564a39613eb7cfe930"
+    },
+    {
+      "name": "E827UpperOrderGlobalSAT",
+      "imports": [
+        "E827UpperOrderGlobalRUP"
+      ],
+      "sha256": "a5c039e6836d03901efb6e1fcc300224a7ac9da41df5eceb5cec7617039d6da3"
+    },
+    {
+      "name": "E827UpperOrderGlobal",
+      "imports": [
+        "E827UpperOrderGlobalChecks",
+        "E827UpperOrderGlobalSAT"
+      ],
+      "sha256": "1c1b07f8488e47051cd4691b99893ab6cd050696a7a01d4203cb5fc4e7fde612"
+    },
+    {
+      "name": "E827UpperAnalytic",
+      "imports": [
+        "Mathlib.Analysis.SpecialFunctions.Log.Basic",
+        "Mathlib.Tactic.Linarith",
+        "Mathlib.Tactic.FieldSimp",
+        "Mathlib.Tactic.Ring",
+        "Mathlib.Tactic.Positivity"
+      ],
+      "sha256": "3d2485319f6d3ab5d79cfc9b2faf76712318a7b642126d57bfe704eba8713d0b"
+    },
+    {
+      "name": "E827UpperOrderChains",
+      "imports": [
+        "E827UpperAnalytic",
+        "Mathlib.Data.List.Chain",
+        "Mathlib.Data.List.Perm.Basic"
+      ],
+      "sha256": "89a4e8efa9bf97780124118eec4befe31fe1ca2ec6dd5394128eb85722946653"
+    },
+    {
+      "name": "Erdos827Defs",
+      "imports": [
+        "Mathlib"
+      ],
+      "sha256": "d8f30e323bca5f62d39364787a86461302ed790fec0e6fc3cd45123ce9d1fdad"
+    },
+    {
+      "name": "E827UpperCollisionIdentity",
+      "imports": [
+        "Erdos827Defs"
+      ],
+      "sha256": "12a990dade24cd0ae8a8a17f451da982c3c2ccd84f226439c97c127659d77db3"
+    },
+    {
+      "name": "E827UpperLinearBranches",
+      "imports": [
+        "Mathlib.Data.Real.Basic",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "5026f9c9c85071bb301a939e25a3de53232279b24adfa2af5bc7a8fc6edf5286"
+    },
+    {
+      "name": "E827UpperRealCollision",
+      "imports": [
+        "E827UpperCollisionIdentity",
+        "E827UpperAnalytic",
+        "E827UpperLinearBranches"
+      ],
+      "sha256": "ac241a2437ab0f6796dd2a04a5e996fcbc7882937e8580ffbfe8028a0b6d4b68"
+    },
+    {
+      "name": "E827UpperWindow",
+      "imports": [
+        "E827UpperOrderChains",
+        "E827UpperRealCollision",
+        "Mathlib.Data.List.FinRange"
+      ],
+      "sha256": "def00aa35295cbd656b1fc85f2d7c54e725fba2e633eb6a1e0730e70f4d4bee5"
+    },
+    {
+      "name": "E827UpperSignPatterns",
+      "imports": [
+        "Mathlib"
+      ],
+      "sha256": "1e5328250e29d7cded7f70b1e346ba7ab5ddfb9e7e32c4868525b6e55b4f3894"
+    },
+    {
+      "name": "E827UpperInputGeometry",
+      "imports": [
+        "E827UpperRealCollision",
+        "E827UpperSignPatterns"
+      ],
+      "sha256": "987b04f2dd6be30dc8de4f038d80b0aa8898e3a8304c9e2b70c49542fa3fb015"
+    },
+    {
+      "name": "E827UpperWindowSigns",
+      "imports": [
+        "E827UpperWindow",
+        "E827UpperInputGeometry"
+      ],
+      "sha256": "f5b065ad25c682d6b557ba7549c30565d76c96dfa7d04fc020e7985e3351cbc5"
+    },
+    {
+      "name": "Erdos827PlaneGeometry",
+      "imports": [
+        "Erdos827Defs",
+        "FormalConjectures.ErdosProblems.«827»"
+      ],
+      "sha256": "0732dc1a35a0de34e279086f1262e7b1dfe2314f28a4b3f54b3591820e759f1b"
+    },
+    {
+      "name": "Erdos827ScoreBridge",
+      "imports": [
+        "Erdos827PlaneGeometry"
+      ],
+      "sha256": "cfe7b2a26ee55606f27c24d7aac58f44eda6a93b6f8474083976905990723a9b"
+    },
+    {
+      "name": "E827UpperOrderGlobalGeometry",
+      "imports": [
+        "E827UpperWindowSigns",
+        "E827UpperOrderGlobalLookup",
+        "Erdos827ScoreBridge"
+      ],
+      "sha256": "ae7dfbd67c61c39f42e969b27f0b9d8820cc51fbd9257e03e16a4b2d627e4bef"
+    },
+    {
+      "name": "E827UpperOrderGlobalMask",
+      "imports": [
+        "E827UpperInputGeometry"
+      ],
+      "sha256": "3839517cad57a1440758ace02c0007e834200042e5bdf9b066d0d074e62ad32c"
+    },
+    {
+      "name": "E827UpperOrderGlobalReal",
+      "imports": [
+        "E827UpperOrderGlobal",
+        "E827UpperOrderGlobalGeometry",
+        "E827UpperOrderGlobalMask"
+      ],
+      "sha256": "442f2ca3a639b18e2ffff7605d5223c1fbf18ccafe0cd72200b9b3dfc91c1db6"
+    },
+    {
+      "name": "HardKernelVars",
+      "imports": [
+        "Mathlib.Data.Real.Basic",
+        "Mathlib.Data.Fin.VecNotation"
+      ],
+      "sha256": "e5ff8309b5439c5326bfbc8643aab3d5d395e37090026cb4cf111a94f76eac63"
+    },
+    {
+      "name": "HardInput34293612544",
+      "imports": [
+        "HardKernelVars"
+      ],
+      "sha256": "008bc4a74993b99af402c86d4cf4ca916ef5ed384d422a656b44032e77f86e38"
+    },
+    {
+      "name": "HardForms34293612544",
+      "imports": [
+        "Mathlib.Data.Real.Basic"
+      ],
+      "sha256": "305f5a0a1a94fe01f18d83b36057440f34cf304cc886937e011770c094a8a86c"
+    },
+    {
+      "name": "HardSem34293612544",
+      "imports": [
+        "HardKernelVars",
+        "HardForms34293612544"
+      ],
+      "sha256": "de26b1b81871c74b83f115abceda0e2f2272c3ad7b2dbc7146fdf612767ef18f"
+    },
+    {
+      "name": "HardAtoms34293612544x0",
+      "imports": [
+        "HardSem34293612544",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "0a64c32cbefb85b26ee99fc95ae8e5569703c331cb45290fe51ac56f81e321ba"
+    },
+    {
+      "name": "HardAtoms34293612544x1",
+      "imports": [
+        "HardSem34293612544",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "d1c09fbf0770f871e15936f4427c29f4fb1cce328fc1d82603a0ed200c58a788"
+    },
+    {
+      "name": "HardAtoms34293612544x2",
+      "imports": [
+        "HardSem34293612544",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "38ed91ad55e542a03c7d7f99c7a4718d4958cce66ee24b8c00a003d91ffa5f13"
+    },
+    {
+      "name": "HardAtoms34293612544x3",
+      "imports": [
+        "HardSem34293612544",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "ac129694e90919c733ecd1fa7c7a02b514fe7bec9cc945a5cf4dfa505ee66d0d"
+    },
+    {
+      "name": "HardAtoms34293612544x4",
+      "imports": [
+        "HardSem34293612544",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "4aa3009cbe445918469c227f00d2c1b6c519195e77e00c5aca7ef4f4fe7387b2"
+    },
+    {
+      "name": "HardAtoms34293612544x5",
+      "imports": [
+        "HardSem34293612544",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "84bdd89c3ff6153167286f2ec281ca7eb0fbafe79246e2f2d87793aa2cd07629"
+    },
+    {
+      "name": "HardAtoms34293612544x6",
+      "imports": [
+        "HardSem34293612544",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "5ac68e7d6673f7de790071f93bd655e12c1461cfaaf64d7b606f34db69fb1c03"
+    },
+    {
+      "name": "HardAtoms34293612544x7",
+      "imports": [
+        "HardSem34293612544",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "d2f5fbf7c4365685930b339b6348ad949554cde3be77903bc8123bd4d5351020"
+    },
+    {
+      "name": "HardAtoms34293612544x8",
+      "imports": [
+        "HardSem34293612544",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "a7ce5042bf4a56caaf0d1a8eea0a133e2fdc0343593545f1ab08f073d33aae68"
+    },
+    {
+      "name": "HardAtoms34293612544x9",
+      "imports": [
+        "HardSem34293612544",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "59cd622126c8f9f0f0f84e3821a99a60a138aabf6be8428a5b91f71617488a19"
+    },
+    {
+      "name": "HardAtoms34293612544x10",
+      "imports": [
+        "HardSem34293612544",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "4794302322cacbec67b324138608f9b9799365e697cc8cae2fdb7a5f829f0f82"
+    },
+    {
+      "name": "HardRaw34293612544",
+      "imports": [
+        "HardInput34293612544",
+        "HardAtoms34293612544x0",
+        "HardAtoms34293612544x1",
+        "HardAtoms34293612544x2",
+        "HardAtoms34293612544x3",
+        "HardAtoms34293612544x4",
+        "HardAtoms34293612544x5",
+        "HardAtoms34293612544x6",
+        "HardAtoms34293612544x7",
+        "HardAtoms34293612544x8",
+        "HardAtoms34293612544x9",
+        "HardAtoms34293612544x10",
+        "Mathlib.Tactic.Tauto"
+      ],
+      "sha256": "92f7a57afd9d3c1686b8b9a3ebe0b3acc257660f87317fc045c151360ae5274b"
+    },
+    {
+      "name": "HardSAT34293612544",
+      "imports": [
+        "Init.Classical"
+      ],
+      "sha256": "36fedf3490cf302ecdee06134c1a7470808fedd92f9507b5921befb4c2d68a69"
+    },
+    {
+      "name": "HardClause34293612544x0",
+      "imports": [
+        "HardRaw34293612544",
+        "HardSAT34293612544"
+      ],
+      "sha256": "1c1a93c85baba83afc0cc7a59a3840c0650796844ec5ae92c1d7a67b82963228"
+    },
+    {
+      "name": "HardClause34293612544x1",
+      "imports": [
+        "HardRaw34293612544",
+        "HardSAT34293612544"
+      ],
+      "sha256": "4fb973ffbdae5127fc9bf9910625e9462f559dc36aad387551ee27a806fbdd89"
+    },
+    {
+      "name": "HardClause34293612544x2",
+      "imports": [
+        "HardRaw34293612544",
+        "HardSAT34293612544"
+      ],
+      "sha256": "e90a5f8078a9d570e649daa6e66979feac53de8732b05941ee742725a37ec99c"
+    },
+    {
+      "name": "HardClause34293612544x3",
+      "imports": [
+        "HardRaw34293612544",
+        "HardSAT34293612544"
+      ],
+      "sha256": "b6f8a7efd955c0cde9c36ee698a35c8f2f2af7809f0a60968724b004957fcd64"
+    },
+    {
+      "name": "HardClause34293612544x4",
+      "imports": [
+        "HardRaw34293612544",
+        "HardSAT34293612544"
+      ],
+      "sha256": "4b4ea386bc5dcdd7ff11d0548a833fb9e3f3381e046c507fbc43024a6abf970d"
+    },
+    {
+      "name": "HardFarkas3429361254400",
+      "imports": [
+        "HardForms34293612544",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "d50302d60d80293ad398f814c14f1b29ae8291581939131544a0b45f1967bcba"
+    },
+    {
+      "name": "HardClause34293612544x5",
+      "imports": [
+        "HardRaw34293612544",
+        "HardSAT34293612544",
+        "HardFarkas3429361254400"
+      ],
+      "sha256": "a6e9a5eeddc0bc1590cd83ff7904ae1b3607bd21a97227fda19a5319416750a2"
+    },
+    {
+      "name": "HardFarkas3429361254401",
+      "imports": [
+        "HardForms34293612544",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "86d7dde6be88c40c56cf92dc4991229318cb3e804a9aa8ab76ddfe6dbdcf9b9d"
+    },
+    {
+      "name": "HardFarkas3429361254402",
+      "imports": [
+        "HardForms34293612544",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "c7947c809e5e089ee2a4d94e4f3fc6b91ebe7bd43f02f02769e11d142bf34a25"
+    },
+    {
+      "name": "HardClause34293612544x6",
+      "imports": [
+        "HardRaw34293612544",
+        "HardSAT34293612544",
+        "HardFarkas3429361254400",
+        "HardFarkas3429361254401",
+        "HardFarkas3429361254402"
+      ],
+      "sha256": "561413b62d52742c78157c36d4a6b708c31dd9bbd68a5b0154c15e2079c040be"
+    },
+    {
+      "name": "HardFarkas3429361254403",
+      "imports": [
+        "HardForms34293612544",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "a8c8743391271617e1174cf03cfeaca8228d2cc4094ef3bf07eac898d6993069"
+    },
+    {
+      "name": "HardFarkas3429361254404",
+      "imports": [
+        "HardForms34293612544",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "3b7bcddaa6fce2e16f99152a9a280ca39786489c6e767b8d7156870c299e6f29"
+    },
+    {
+      "name": "HardFarkas3429361254405",
+      "imports": [
+        "HardForms34293612544",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "35021882535a0e50c3f5dda308483e1de26dc9cda2e9ac358ba2f23059ae80cc"
+    },
+    {
+      "name": "HardClause34293612544x7",
+      "imports": [
+        "HardRaw34293612544",
+        "HardSAT34293612544",
+        "HardFarkas3429361254402",
+        "HardFarkas3429361254403",
+        "HardFarkas3429361254404",
+        "HardFarkas3429361254405"
+      ],
+      "sha256": "b815e7c9d281fd534fc6cfed9d0a42f42fdba5a12e3c24b7e721d9e065b91d20"
+    },
+    {
+      "name": "HardFarkas3429361254406",
+      "imports": [
+        "HardForms34293612544",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "5f14e1e7da4c2d9c403141ff7c6873747fa9cb009b64ddfdca0aa79fb26fec62"
+    },
+    {
+      "name": "HardFarkas3429361254407",
+      "imports": [
+        "HardForms34293612544",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "dace0e47c4f3e7fb08804d9b56d0ba714dc7d87eea4b0b28597a3cf63852e9d4"
+    },
+    {
+      "name": "HardClause34293612544x8",
+      "imports": [
+        "HardRaw34293612544",
+        "HardSAT34293612544",
+        "HardFarkas3429361254405",
+        "HardFarkas3429361254406",
+        "HardFarkas3429361254407"
+      ],
+      "sha256": "39a240728dfe9bdcb9e41c95cd07348af21075916990860da1156fbdafc37ec2"
+    },
+    {
+      "name": "HardKernel34293612544",
+      "imports": [
+        "HardClause34293612544x0",
+        "HardClause34293612544x1",
+        "HardClause34293612544x2",
+        "HardClause34293612544x3",
+        "HardClause34293612544x4",
+        "HardClause34293612544x5",
+        "HardClause34293612544x6",
+        "HardClause34293612544x7",
+        "HardClause34293612544x8"
+      ],
+      "sha256": "7b67a812f5af667d1e43bebb6f15cd21d23c2eea49fa4b5393083d76fb2e4652"
+    },
+    {
+      "name": "E827UpperReciprocal",
+      "imports": [
+        "Erdos827ScoreBridge",
+        "E827UpperSignPatterns"
+      ],
+      "sha256": "9ae9dd89d22583e36bdec64d1789ca49d560b19bf12858a3b7e57ae31119eafe"
+    },
+    {
+      "name": "E827UpperHardReal",
+      "imports": [
+        "HardKernelVars",
+        "E827UpperInputGeometry",
+        "E827UpperReciprocal"
+      ],
+      "sha256": "be6898436def53b4254f39d4e079e6cdee2b524f1457ee37394de1d1571381bc"
+    },
+    {
+      "name": "E827UpperHardCoordinates",
+      "imports": [
+        "E827UpperHardReal"
+      ],
+      "sha256": "3a004d311ab83bac44d2e1f36623d357806d8b8c3f75f45eab29040138f512b2"
+    },
+    {
+      "name": "HardRealInputs34293612544",
+      "imports": [
+        "HardInput34293612544",
+        "E827UpperHardCoordinates"
+      ],
+      "sha256": "bcd720973c99ce69eb6cbc18aca18dfb3c5c0ef9b67b76495504a6e273cfe224"
+    },
+    {
+      "name": "E827UpperMaskTransfer",
+      "imports": [
+        "E827UpperHardReal"
+      ],
+      "sha256": "504865da642972c7ae80704b41ae07f82b62d83c5853d9f630dfd39e6638c887"
+    },
+    {
+      "name": "E827UpperPackedWindows",
+      "imports": [
+        "E827UpperHardCoordinates",
+        "E827UpperMaskTransfer",
+        "E827UpperWindowSigns"
+      ],
+      "sha256": "88b5218b1b85e4d80f1367658da038970fe5ad0dc8b50f2f6b45ee328b782096"
+    },
+    {
+      "name": "HardWindows34293612544",
+      "imports": [
+        "E827UpperPackedWindows",
+        "HardInput34293612544"
+      ],
+      "sha256": "8fe5c0db2c6f579873ffc3fea736cdcd68b518a71dbecf588f1aae45a3aa81d8"
+    },
+    {
+      "name": "HardGeometric34293612544",
+      "imports": [
+        "HardKernel34293612544",
+        "HardRealInputs34293612544",
+        "HardWindows34293612544"
+      ],
+      "sha256": "7617bf4bd0fb83732880230ea836dccf6af9b4499dfe19d5af55fb60fe5adad6"
+    },
+    {
+      "name": "HardInput34327166976",
+      "imports": [
+        "HardKernelVars"
+      ],
+      "sha256": "8c9f93a1f1ed1057edffdcbba20dc93d5b70ac98c007bf6ae55a3fff3455c502"
+    },
+    {
+      "name": "HardForms34327166976",
+      "imports": [
+        "Mathlib.Data.Real.Basic"
+      ],
+      "sha256": "9341aef38aaadb90eb799a950382c59d2c4a2cd8524d348a02abd32934b2fe73"
+    },
+    {
+      "name": "HardSem34327166976",
+      "imports": [
+        "HardKernelVars",
+        "HardForms34327166976"
+      ],
+      "sha256": "c64a5be38b9e94e4f8b533aa6749eeb67827d37201f31091b8c07d4796a6588a"
+    },
+    {
+      "name": "HardAtoms34327166976x0",
+      "imports": [
+        "HardSem34327166976",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "e241cdd07892856359ff1d8bcf04ebe941f1bc0b704434ccf515adfec41f1870"
+    },
+    {
+      "name": "HardAtoms34327166976x1",
+      "imports": [
+        "HardSem34327166976",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "1062b829322716612b1357f9c6f3d37040f62483d6ff9e2d24788b0cd48d425a"
+    },
+    {
+      "name": "HardAtoms34327166976x2",
+      "imports": [
+        "HardSem34327166976",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "65b4326965cf7102506a83969efaef49ea3b2727fa20a777d41e8e1199784717"
+    },
+    {
+      "name": "HardAtoms34327166976x3",
+      "imports": [
+        "HardSem34327166976",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "522a6a71f80f4c360f72e408365f3dd903ce0f673be6761f78512d883eeaad7c"
+    },
+    {
+      "name": "HardAtoms34327166976x4",
+      "imports": [
+        "HardSem34327166976",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "f4378112bbca2f4ad7236958db34ce832d362f1839286f44f01cb757e2f0ffb0"
+    },
+    {
+      "name": "HardAtoms34327166976x5",
+      "imports": [
+        "HardSem34327166976",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "6f0c86cc3485985df1a4427f05a5efb69ef44264bde26a6ea62aa3c5e5f7bc64"
+    },
+    {
+      "name": "HardAtoms34327166976x6",
+      "imports": [
+        "HardSem34327166976",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "1b07db61a2a38b48fe9d50cf80ba1443c1b346f4a3440d8f7c04ca28cad6d5f8"
+    },
+    {
+      "name": "HardAtoms34327166976x7",
+      "imports": [
+        "HardSem34327166976",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "e7a37157a60cc71e7ee3212749ac164a995f4e7e3e5333ff961c738775ee365c"
+    },
+    {
+      "name": "HardAtoms34327166976x8",
+      "imports": [
+        "HardSem34327166976",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "509883d458eadccdde67d33892b888de70622359153edff05897f2edcc7a9b12"
+    },
+    {
+      "name": "HardRaw34327166976",
+      "imports": [
+        "HardInput34327166976",
+        "HardAtoms34327166976x0",
+        "HardAtoms34327166976x1",
+        "HardAtoms34327166976x2",
+        "HardAtoms34327166976x3",
+        "HardAtoms34327166976x4",
+        "HardAtoms34327166976x5",
+        "HardAtoms34327166976x6",
+        "HardAtoms34327166976x7",
+        "HardAtoms34327166976x8",
+        "Mathlib.Tactic.Tauto"
+      ],
+      "sha256": "4d635136b038e4b465c47c58fddff0d45cdfb9754483d196a99c2e420cb191f9"
+    },
+    {
+      "name": "HardSAT34327166976",
+      "imports": [
+        "Init.Classical"
+      ],
+      "sha256": "ce3c0bdd75678d1cd7e36786c717e5315a14aa8e5fb2e77f7c1c8cff0c1c7f5e"
+    },
+    {
+      "name": "HardClause34327166976x0",
+      "imports": [
+        "HardRaw34327166976",
+        "HardSAT34327166976"
+      ],
+      "sha256": "b0a5d62565adbea025d6e403f10cf7390d7ce041ced82fbd16a15215e91e4b0a"
+    },
+    {
+      "name": "HardClause34327166976x1",
+      "imports": [
+        "HardRaw34327166976",
+        "HardSAT34327166976"
+      ],
+      "sha256": "3e0e0a4f7bff4aa5474212fd1fda26ecfb98fc1167adf2d0ec2d9715936d6e2b"
+    },
+    {
+      "name": "HardClause34327166976x2",
+      "imports": [
+        "HardRaw34327166976",
+        "HardSAT34327166976"
+      ],
+      "sha256": "c44136731a6bf8490ce48bb82af677c513cf3ec936654a120a49981696afb737"
+    },
+    {
+      "name": "HardFarkas3432716697600",
+      "imports": [
+        "HardForms34327166976",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "59090ae17c0378903d6b6f2a275bc36fdbe41924b98cfe515a8d9110d002e319"
+    },
+    {
+      "name": "HardClause34327166976x3",
+      "imports": [
+        "HardRaw34327166976",
+        "HardSAT34327166976",
+        "HardFarkas3432716697600"
+      ],
+      "sha256": "d83f7337ec6ed9228ffe9e88be1b9895f977df1e1c48462c40efe7993f2197f3"
+    },
+    {
+      "name": "HardFarkas3432716697601",
+      "imports": [
+        "HardForms34327166976",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "2052e00c8727d8b3bb76b14805c9e3ec491ad3cc202d7c01c8b9d072ebc6fd56"
+    },
+    {
+      "name": "HardFarkas3432716697602",
+      "imports": [
+        "HardForms34327166976",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "ea0b8cc643ca48f5792e29738655eb3822bdaad0fa754f28b905cac3f6a33446"
+    },
+    {
+      "name": "HardFarkas3432716697603",
+      "imports": [
+        "HardForms34327166976",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "448da252f1292969ac137348b8249223bd609602fca968653f6b6a63e38619f7"
+    },
+    {
+      "name": "HardClause34327166976x4",
+      "imports": [
+        "HardRaw34327166976",
+        "HardSAT34327166976",
+        "HardFarkas3432716697600",
+        "HardFarkas3432716697601",
+        "HardFarkas3432716697602",
+        "HardFarkas3432716697603"
+      ],
+      "sha256": "0be542bcdbb3e1ab64682ee11ced09351b968554d6d45e9eade4cb183df8644f"
+    },
+    {
+      "name": "HardFarkas3432716697604",
+      "imports": [
+        "HardForms34327166976",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "969b74cc1c932c81cd55d6e579ef1bdb03c1680ecf25c94a148d888c7b791277"
+    },
+    {
+      "name": "HardFarkas3432716697605",
+      "imports": [
+        "HardForms34327166976",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "ee644c2ff7776803b3eb9e73d64c96de75fdcd4749544e36c809646c3d7de49d"
+    },
+    {
+      "name": "HardClause34327166976x5",
+      "imports": [
+        "HardRaw34327166976",
+        "HardSAT34327166976",
+        "HardFarkas3432716697603",
+        "HardFarkas3432716697604",
+        "HardFarkas3432716697605"
+      ],
+      "sha256": "0784290c78e35068e9a7225e2ddb370936ea48f8fac31707e2501d06094c3915"
+    },
+    {
+      "name": "HardKernel34327166976",
+      "imports": [
+        "HardClause34327166976x0",
+        "HardClause34327166976x1",
+        "HardClause34327166976x2",
+        "HardClause34327166976x3",
+        "HardClause34327166976x4",
+        "HardClause34327166976x5"
+      ],
+      "sha256": "568f040b62975bbeb6d086bfe269d378ed878ebd275246ba816b938f8884b4f9"
+    },
+    {
+      "name": "HardRealInputs34327166976",
+      "imports": [
+        "HardInput34327166976",
+        "E827UpperHardCoordinates"
+      ],
+      "sha256": "94f79a5f6b19ca115aba36074f4e85d1758bb7a78b3e7cb974d04f9f6ffcb6e7"
+    },
+    {
+      "name": "HardWindows34327166976",
+      "imports": [
+        "E827UpperPackedWindows",
+        "HardInput34327166976"
+      ],
+      "sha256": "3c168be1e8c1752a8da82305826d9a5da7ddf271122525a09ff44c926109733a"
+    },
+    {
+      "name": "HardGeometric34327166976",
+      "imports": [
+        "HardKernel34327166976",
+        "HardRealInputs34327166976",
+        "HardWindows34327166976"
+      ],
+      "sha256": "fd9c8ea8d27f610d53b7eeb2e296902996c19eb181078a3f83ade6ee2385e6bb"
+    },
+    {
+      "name": "HardInput34327199744",
+      "imports": [
+        "HardKernelVars"
+      ],
+      "sha256": "313b254d6012dbbcdef4e09d14cbe3a694b0b2b8d517aba3fbc9e52d44c32acc"
+    },
+    {
+      "name": "HardForms",
+      "imports": [
+        "Mathlib.Data.Real.Basic"
+      ],
+      "sha256": "fe553810fed70c6f94ec483bf4bdbfba186f36c96db7bea67c1ee06864aa82a0"
+    },
+    {
+      "name": "HardSem34327199744",
+      "imports": [
+        "HardKernelVars",
+        "HardForms"
+      ],
+      "sha256": "ff57824a1cecf6b4d877a7fe4d5d18dcd5b962be734ec41867df058f41ce2ff0"
+    },
+    {
+      "name": "HardAtoms34327199744x0",
+      "imports": [
+        "HardSem34327199744",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "79a034e353bb89a8701c32caa6ff4829a667f5ad32db171151b009f95bc6b7ee"
+    },
+    {
+      "name": "HardAtoms34327199744x1",
+      "imports": [
+        "HardSem34327199744",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "18f8ec33000d6edceca211bf2c95b2a8ccc5d98dd7bdb0fb5df98e5d5fa119e3"
+    },
+    {
+      "name": "HardAtoms34327199744x2",
+      "imports": [
+        "HardSem34327199744",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "538cdae0750d66b99abca8b94e94087d6707d7c3f6977e8adb73c23480a1adf6"
+    },
+    {
+      "name": "HardAtoms34327199744x3",
+      "imports": [
+        "HardSem34327199744",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "a7871238d2fca1add1f3efeca1eb053f56c1702156d44f8b8767fd43831e4b30"
+    },
+    {
+      "name": "HardAtoms34327199744x4",
+      "imports": [
+        "HardSem34327199744",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "5ef469a340d423af03abb006893e06700b442ee66c4aab714be9678c769f3ab7"
+    },
+    {
+      "name": "HardAtoms34327199744x5",
+      "imports": [
+        "HardSem34327199744",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "2fd21fb30e1b3da241205a6e09b4d84f4d5450eccb6475451c8983d0827fd096"
+    },
+    {
+      "name": "HardAtoms34327199744x6",
+      "imports": [
+        "HardSem34327199744",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "1987c1330bad9cc673a24d6c6b4235ac0d4eed374e2b0bc56bb71348c35df1a9"
+    },
+    {
+      "name": "HardAtoms34327199744x7",
+      "imports": [
+        "HardSem34327199744",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "0ce69e8d21ff59807ad4ac7c999c0f2dbfab135c672dfec4738da8fbcea3cbc5"
+    },
+    {
+      "name": "HardAtoms34327199744x8",
+      "imports": [
+        "HardSem34327199744",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "41160583b02eb060d9d4af3cb8bc286bbadf3fdbfdd970573df72ae719a3899b"
+    },
+    {
+      "name": "HardAtoms34327199744x9",
+      "imports": [
+        "HardSem34327199744",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "749bd9d63d7a15e5c56d5a68ab87d7efb5756408fc6ba162c3676de433d45254"
+    },
+    {
+      "name": "HardAtoms34327199744x10",
+      "imports": [
+        "HardSem34327199744",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "6dfc618da183ee00f3268044f2add5c1712ad73db782ec5d4688060a03941abf"
+    },
+    {
+      "name": "HardAtoms34327199744x11",
+      "imports": [
+        "HardSem34327199744",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "a14b5d87f8903194a416a90681b8888a490af4532a66a7b7352253168c1d46fb"
+    },
+    {
+      "name": "HardRaw34327199744",
+      "imports": [
+        "HardInput34327199744",
+        "HardAtoms34327199744x0",
+        "HardAtoms34327199744x1",
+        "HardAtoms34327199744x2",
+        "HardAtoms34327199744x3",
+        "HardAtoms34327199744x4",
+        "HardAtoms34327199744x5",
+        "HardAtoms34327199744x6",
+        "HardAtoms34327199744x7",
+        "HardAtoms34327199744x8",
+        "HardAtoms34327199744x9",
+        "HardAtoms34327199744x10",
+        "HardAtoms34327199744x11",
+        "Mathlib.Tactic.Tauto"
+      ],
+      "sha256": "dc6bc32fef715bc4e8c4d29b3d13f71f25e240be715a7312dca7f48e3dd4d326"
+    },
+    {
+      "name": "HardSAT34327199744",
+      "imports": [
+        "Init.Classical"
+      ],
+      "sha256": "97617a7dddd4f678984fb0fc78d76cf5a0d2b9bc36d64fa05857faafa1d9bf30"
+    },
+    {
+      "name": "HardClause34327199744x0",
+      "imports": [
+        "HardRaw34327199744",
+        "HardSAT34327199744"
+      ],
+      "sha256": "6f1ac094e419794690ca923f77f9c93a5700e5f948c3a691db820e0d57434704"
+    },
+    {
+      "name": "HardClause34327199744x1",
+      "imports": [
+        "HardRaw34327199744",
+        "HardSAT34327199744"
+      ],
+      "sha256": "cb84a051a3cce44120ac552e58dc476806b1aa7e9b1e4779cb8d99b961216e86"
+    },
+    {
+      "name": "HardClause34327199744x2",
+      "imports": [
+        "HardRaw34327199744",
+        "HardSAT34327199744"
+      ],
+      "sha256": "e6d1c96fce758fd52cccf1cdbc2a5c45e6c81cfcc2f0ec727060d0ca0731b040"
+    },
+    {
+      "name": "HardClause34327199744x3",
+      "imports": [
+        "HardRaw34327199744",
+        "HardSAT34327199744"
+      ],
+      "sha256": "9ba4669e4bb6bea68782d6956c95854db971439ef4f68582d2b855be515fa9a2"
+    },
+    {
+      "name": "HardClause34327199744x4",
+      "imports": [
+        "HardRaw34327199744",
+        "HardSAT34327199744"
+      ],
+      "sha256": "55f2956f73a5cc49cdf4ebf1ee513f4c4954f4a67981c57fbc362cf0b05df096"
+    },
+    {
+      "name": "HardClause34327199744x5",
+      "imports": [
+        "HardRaw34327199744",
+        "HardSAT34327199744"
+      ],
+      "sha256": "15d4451b275e4e318c7498770ce5a81027dcb1db11a8bb91edbd0194d0a30b05"
+    },
+    {
+      "name": "HardFarkas00",
+      "imports": [
+        "HardForms",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "47feff713dc1b4e94768b407a3b58718c363d83800eb054a22e32fed353b3e7a"
+    },
+    {
+      "name": "HardClause34327199744x6",
+      "imports": [
+        "HardRaw34327199744",
+        "HardSAT34327199744",
+        "HardFarkas00"
+      ],
+      "sha256": "563d2501cdece0f8574d0fd7c67b6cde363b70c71e1818c44f0050335cb9504e"
+    },
+    {
+      "name": "HardFarkas01",
+      "imports": [
+        "HardForms",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "a9496cf8b476a745a54298e36ab4603d8d77a2ecbc59f6ebcd8f1097020e421e"
+    },
+    {
+      "name": "HardClause34327199744x7",
+      "imports": [
+        "HardRaw34327199744",
+        "HardSAT34327199744",
+        "HardFarkas00",
+        "HardFarkas01"
+      ],
+      "sha256": "d2ac392965922b62d0cda872ea1c8bc818040a79c2b5df89ef8e77a8df261a2b"
+    },
+    {
+      "name": "HardFarkas02",
+      "imports": [
+        "HardForms",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "878eee0db272689cb1e3966a83319244068380520c01e626a03d95fc1bc69799"
+    },
+    {
+      "name": "HardFarkas03",
+      "imports": [
+        "HardForms",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "d0664c649cd5a18d24025040fddb39af9e9b7e4b7ab7fdb99bf8b9b71b1b55a4"
+    },
+    {
+      "name": "HardClause34327199744x8",
+      "imports": [
+        "HardRaw34327199744",
+        "HardSAT34327199744",
+        "HardFarkas01",
+        "HardFarkas02",
+        "HardFarkas03"
+      ],
+      "sha256": "e9590ede974e987e6626fc59fcac46b8e94ce1a3bdf6e0c0e5625161237cab63"
+    },
+    {
+      "name": "HardFarkas04",
+      "imports": [
+        "HardForms",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "6ee8afea0de59bb02b55b290e9e9ca1a9ceae6a1efeb75451865014dc9e8f8d2"
+    },
+    {
+      "name": "HardFarkas05",
+      "imports": [
+        "HardForms",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "874e83753e508827620e7cfdc9bd0e0b923a53260012b8b2b6d9a3522d3a627d"
+    },
+    {
+      "name": "HardClause34327199744x9",
+      "imports": [
+        "HardRaw34327199744",
+        "HardSAT34327199744",
+        "HardFarkas03",
+        "HardFarkas04",
+        "HardFarkas05"
+      ],
+      "sha256": "ed3c793413b7f659f36c1689851519ebc5e72975081aa50e93e7282fc6263264"
+    },
+    {
+      "name": "HardFarkas06",
+      "imports": [
+        "HardForms",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "9317d5e98f386391f982161c36f0b94319fa47951b58220deb1a1c103efacdc6"
+    },
+    {
+      "name": "HardFarkas07",
+      "imports": [
+        "HardForms",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "8fe742617ab13ba4653060beb31b98621f9623b848b1456c0ea2ba8263ade853"
+    },
+    {
+      "name": "HardFarkas08",
+      "imports": [
+        "HardForms",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "6b4c32eaa24e0d79811f8cf55217f3423363e30a2699549a9096649f1b016a1a"
+    },
+    {
+      "name": "HardFarkas09",
+      "imports": [
+        "HardForms",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "c5122ebc69c99bd43fd2acb638f1c6e32c934a17b739732a5e3182fcc9c3dce4"
+    },
+    {
+      "name": "HardClause34327199744x10",
+      "imports": [
+        "HardRaw34327199744",
+        "HardSAT34327199744",
+        "HardFarkas05",
+        "HardFarkas06",
+        "HardFarkas07",
+        "HardFarkas08",
+        "HardFarkas09"
+      ],
+      "sha256": "a341458a9f5793434b97f8c434a3cc328a727f27ce76086395207398f595f44e"
+    },
+    {
+      "name": "HardClause34327199744x11",
+      "imports": [
+        "HardRaw34327199744",
+        "HardSAT34327199744",
+        "HardFarkas09"
+      ],
+      "sha256": "357f3a2d1ecf704f2b3f18cb11e98b21bf996a4ec89148fb9015e89a6eb887b2"
+    },
+    {
+      "name": "HardKernel34327199744",
+      "imports": [
+        "HardClause34327199744x0",
+        "HardClause34327199744x1",
+        "HardClause34327199744x2",
+        "HardClause34327199744x3",
+        "HardClause34327199744x4",
+        "HardClause34327199744x5",
+        "HardClause34327199744x6",
+        "HardClause34327199744x7",
+        "HardClause34327199744x8",
+        "HardClause34327199744x9",
+        "HardClause34327199744x10",
+        "HardClause34327199744x11"
+      ],
+      "sha256": "1ddefbf69283adb0ed6b154ce2be4525343d3456b28f7887aaa01b9e24ce9fb5"
+    },
+    {
+      "name": "HardRealInputs34327199744",
+      "imports": [
+        "HardInput34327199744",
+        "E827UpperHardCoordinates"
+      ],
+      "sha256": "4234c02364553bb5c6686ede61fb6aca852a22791372da258740e11d057b27c9"
+    },
+    {
+      "name": "HardWindows34327199744",
+      "imports": [
+        "E827UpperPackedWindows",
+        "HardInput34327199744"
+      ],
+      "sha256": "c0125c4b469da42252d9c6a9224ac714def90328cc750239e5c0a60d3bbcfa5d"
+    },
+    {
+      "name": "HardGeometric34327199744",
+      "imports": [
+        "HardKernel34327199744",
+        "HardRealInputs34327199744",
+        "HardWindows34327199744"
+      ],
+      "sha256": "75438e0261080c4035b725ebc8c018ba6c3cb4fa7377c5e46f0f2628fe9eaa68"
+    },
+    {
+      "name": "HardInput34343976960",
+      "imports": [
+        "HardKernelVars"
+      ],
+      "sha256": "8086c29472b27f9adb6843afb6e603ffc1bc25271c7d9cf53c25b35d8c60ac34"
+    },
+    {
+      "name": "HardForms34343976960",
+      "imports": [
+        "Mathlib.Data.Real.Basic"
+      ],
+      "sha256": "4b3b2e5c77f16207e90542e0b0b57156987272183d8da57e8808e71a561617f9"
+    },
+    {
+      "name": "HardSem34343976960",
+      "imports": [
+        "HardKernelVars",
+        "HardForms34343976960"
+      ],
+      "sha256": "efc3046eafce13d8447f235c9e88d59f7bc3771030fe18a3503563ad6616ed6a"
+    },
+    {
+      "name": "HardAtoms34343976960x0",
+      "imports": [
+        "HardSem34343976960",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "76d74862a08b02c8f7dfddc32a8a18385b8a4cccda0f63bf0927ea64548b6e4c"
+    },
+    {
+      "name": "HardAtoms34343976960x1",
+      "imports": [
+        "HardSem34343976960",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "f1253245548e41e3114178af2dc3988f92de6bff3379c04868d136fcca3fc118"
+    },
+    {
+      "name": "HardAtoms34343976960x2",
+      "imports": [
+        "HardSem34343976960",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "5b2bce713de9cbf92ccdaf4659adc29c5d910f0e33d35f6f42464354c773cbdd"
+    },
+    {
+      "name": "HardAtoms34343976960x3",
+      "imports": [
+        "HardSem34343976960",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "5916cdc390cff96f95e96f72f5d9ee5272b55e1de91fb0bf0371915d1030f627"
+    },
+    {
+      "name": "HardRaw34343976960",
+      "imports": [
+        "HardInput34343976960",
+        "HardAtoms34343976960x0",
+        "HardAtoms34343976960x1",
+        "HardAtoms34343976960x2",
+        "HardAtoms34343976960x3",
+        "Mathlib.Tactic.Tauto"
+      ],
+      "sha256": "d1b6af9b6c1894afa7de196812fe437880d2caae2926e7eba3bc96b53ff3989c"
+    },
+    {
+      "name": "HardSAT34343976960",
+      "imports": [
+        "Init.Classical"
+      ],
+      "sha256": "cf75c455813839fe1c781a5524e005fb90dbb9940c29acac71f871995391002e"
+    },
+    {
+      "name": "HardClause34343976960x0",
+      "imports": [
+        "HardRaw34343976960",
+        "HardSAT34343976960"
+      ],
+      "sha256": "5c9fc629486b0f77d5cd3053fb3aefd0c6a9849843aa65336777aa04b5c43313"
+    },
+    {
+      "name": "HardFarkas3434397696000",
+      "imports": [
+        "HardForms34343976960",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "ed71af0e05ebc6747a1685f5708b4979554a6203beb8cf94ee8c381d2823206a"
+    },
+    {
+      "name": "HardClause34343976960x1",
+      "imports": [
+        "HardRaw34343976960",
+        "HardSAT34343976960",
+        "HardFarkas3434397696000"
+      ],
+      "sha256": "ceb183db835d57ba153d2c1b34b89ee082586485372d7fc2c106f44291067769"
+    },
+    {
+      "name": "HardClause34343976960x2",
+      "imports": [
+        "HardRaw34343976960",
+        "HardSAT34343976960",
+        "HardFarkas3434397696000"
+      ],
+      "sha256": "734aa9a622d641fe7cd79dd242f64635d375e047d1b15d18d6361961344df698"
+    },
+    {
+      "name": "HardKernel34343976960",
+      "imports": [
+        "HardClause34343976960x0",
+        "HardClause34343976960x1",
+        "HardClause34343976960x2"
+      ],
+      "sha256": "7349ed64047cf47af0857161058569b7f8cb0fcd50563935943a562a05a3b0c2"
+    },
+    {
+      "name": "HardRealInputs34343976960",
+      "imports": [
+        "HardInput34343976960",
+        "E827UpperHardCoordinates"
+      ],
+      "sha256": "aaebe89b2143fb1f4ebcb82e49f1aed8004dbb092fe20e05cd7fd1f389240c7f"
+    },
+    {
+      "name": "HardWindows34343976960",
+      "imports": [
+        "E827UpperPackedWindows",
+        "HardInput34343976960"
+      ],
+      "sha256": "5d3be72f3d9dbb1e4d79946078de21ede75974badc42d704003de993fa1817a1"
+    },
+    {
+      "name": "HardGeometric34343976960",
+      "imports": [
+        "HardKernel34343976960",
+        "HardRealInputs34343976960",
+        "HardWindows34343976960"
+      ],
+      "sha256": "c8c7564719fadb4ca8c98f9dbfbf24514075c8624382c2de98563a30a6869de0"
+    },
+    {
+      "name": "HardInput34352390144",
+      "imports": [
+        "HardKernelVars"
+      ],
+      "sha256": "8ea86362ba2dc21ba098e9bbbfbcbebfc913e1e97f9715be1e5e8f155974c0d8"
+    },
+    {
+      "name": "HardForms34352390144",
+      "imports": [
+        "Mathlib.Data.Real.Basic"
+      ],
+      "sha256": "f910218f47fcae9d760717ac20f695bd7e9a7fddf8cdedfd5a6233d029cfa0d2"
+    },
+    {
+      "name": "HardSem34352390144",
+      "imports": [
+        "HardKernelVars",
+        "HardForms34352390144"
+      ],
+      "sha256": "98d089b79a71b3d99b14d02a39ef7a9cacce59453a51cbc24c54d38108be4698"
+    },
+    {
+      "name": "HardAtoms34352390144x0",
+      "imports": [
+        "HardSem34352390144",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "8d67ec402dcc23d458a71aa13a52efe1d4a9fa5cb830b6087282e07c73b84e5d"
+    },
+    {
+      "name": "HardAtoms34352390144x1",
+      "imports": [
+        "HardSem34352390144",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "54aa8876a4b5542131cba248395c2c3544c940070008a115d5c81e21e8f630f1"
+    },
+    {
+      "name": "HardAtoms34352390144x2",
+      "imports": [
+        "HardSem34352390144",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "65eb3fa3e82f7bd713285d50323a55006c6fe9c18c506097408b782424b1cb3f"
+    },
+    {
+      "name": "HardAtoms34352390144x3",
+      "imports": [
+        "HardSem34352390144",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "32c6c5af7f523b8c8e175350d3ab30f2e5343ab077f1c8f8f1e39f0d0c3362ab"
+    },
+    {
+      "name": "HardAtoms34352390144x4",
+      "imports": [
+        "HardSem34352390144",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "1dd8f3b1ccf6d84da7d9df312d13ed6fbb74ef679b6169608ba499b51a4588ee"
+    },
+    {
+      "name": "HardAtoms34352390144x5",
+      "imports": [
+        "HardSem34352390144",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "a0dec7a493a14e4a97e0031bfa30539daef121a2c5cc24463bc09f16ade59766"
+    },
+    {
+      "name": "HardAtoms34352390144x6",
+      "imports": [
+        "HardSem34352390144",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "c313ecce7074ba20be940a8b904054b2dd44878e6029a861c52a535ec8cd87ab"
+    },
+    {
+      "name": "HardAtoms34352390144x7",
+      "imports": [
+        "HardSem34352390144",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "572c9d29392154d7cb01c70f7cf4135efd95095940600c90567574df39d28861"
+    },
+    {
+      "name": "HardAtoms34352390144x8",
+      "imports": [
+        "HardSem34352390144",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "73d7b6af5ba35662377558138b301b4533ecd4c98604fc8905d881c604cd925e"
+    },
+    {
+      "name": "HardAtoms34352390144x9",
+      "imports": [
+        "HardSem34352390144",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "8155969fcbb20a0e7337c78572d329f23c3c9dda8fb4c1c5931a922e8e9030fc"
+    },
+    {
+      "name": "HardAtoms34352390144x10",
+      "imports": [
+        "HardSem34352390144",
+        "Mathlib.Tactic.Linarith"
+      ],
+      "sha256": "e21fc4b9eb3332619e1a2cc3f4d50fb224a8f4e14dd337e2fd51d10523ac2387"
+    },
+    {
+      "name": "HardRaw34352390144",
+      "imports": [
+        "HardInput34352390144",
+        "HardAtoms34352390144x0",
+        "HardAtoms34352390144x1",
+        "HardAtoms34352390144x2",
+        "HardAtoms34352390144x3",
+        "HardAtoms34352390144x4",
+        "HardAtoms34352390144x5",
+        "HardAtoms34352390144x6",
+        "HardAtoms34352390144x7",
+        "HardAtoms34352390144x8",
+        "HardAtoms34352390144x9",
+        "HardAtoms34352390144x10",
+        "Mathlib.Tactic.Tauto"
+      ],
+      "sha256": "2baefa11bbbc01951ee650f1bec01062d60405b89e678b390e06252b6a80361e"
+    },
+    {
+      "name": "HardSAT34352390144",
+      "imports": [
+        "Init.Classical"
+      ],
+      "sha256": "7e814cd7c98d6626ca7fad5b6948eb323739ad75181855691a7165d11012064a"
+    },
+    {
+      "name": "HardClause34352390144x0",
+      "imports": [
+        "HardRaw34352390144",
+        "HardSAT34352390144"
+      ],
+      "sha256": "2f6bbfd7584f7f38a723edcd9172f2895675e7c6befed33b6f764366c7999b1d"
+    },
+    {
+      "name": "HardClause34352390144x1",
+      "imports": [
+        "HardRaw34352390144",
+        "HardSAT34352390144"
+      ],
+      "sha256": "a627420a19c5c2192cbf2a1c980ab8e35209b0f072221abb42a241f6785c8f5a"
+    },
+    {
+      "name": "HardClause34352390144x2",
+      "imports": [
+        "HardRaw34352390144",
+        "HardSAT34352390144"
+      ],
+      "sha256": "52a0e6ea667ad6204050f981c67b11657ac6cec361c7876a922efd6a9bbb0854"
+    },
+    {
+      "name": "HardClause34352390144x3",
+      "imports": [
+        "HardRaw34352390144",
+        "HardSAT34352390144"
+      ],
+      "sha256": "b7a3eb0d5510d3cefd81dd89f41623eb8ff64a64bc0f5422dccefee6131953c9"
+    },
+    {
+      "name": "HardClause34352390144x4",
+      "imports": [
+        "HardRaw34352390144",
+        "HardSAT34352390144"
+      ],
+      "sha256": "67aadc38aa01685eed03b471154db3808ddbe608043df5cb5b2c4010d6fdc921"
+    },
+    {
+      "name": "HardFarkas3435239014400",
+      "imports": [
+        "HardForms34352390144",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "0f0ce6a91afe3ff721bcd7edac1f8dd8ffeb51b91767da3aa5039ec867856c36"
+    },
+    {
+      "name": "HardClause34352390144x5",
+      "imports": [
+        "HardRaw34352390144",
+        "HardSAT34352390144",
+        "HardFarkas3435239014400"
+      ],
+      "sha256": "b8076bcfad3a79a9285be0f08e1fcb10cb2ad71dc44d43659c140295a8e2606d"
+    },
+    {
+      "name": "HardFarkas3435239014401",
+      "imports": [
+        "HardForms34352390144",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "fc12487f864118b547bca83e124eb3c3518ff661b485410dbbea6c35197ffdd2"
+    },
+    {
+      "name": "HardFarkas3435239014402",
+      "imports": [
+        "HardForms34352390144",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "fcc308ad758b0247367032fe5ea2610d1e1f969595e7536284d136f4758f4da1"
+    },
+    {
+      "name": "HardClause34352390144x6",
+      "imports": [
+        "HardRaw34352390144",
+        "HardSAT34352390144",
+        "HardFarkas3435239014400",
+        "HardFarkas3435239014401",
+        "HardFarkas3435239014402"
+      ],
+      "sha256": "cba4322554228a3fa3fe5cc991bc304b90e14987fef15005bc0323ea62a418d7"
+    },
+    {
+      "name": "HardFarkas3435239014403",
+      "imports": [
+        "HardForms34352390144",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "1671180f9bc0840e46ea2d91b62526b6b61dae82152ae90ac1007aa2373afaed"
+    },
+    {
+      "name": "HardFarkas3435239014404",
+      "imports": [
+        "HardForms34352390144",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "983c8ae9a5322df9db19721daa244476f7d43bb5a19be68d9eb890756d8a122f"
+    },
+    {
+      "name": "HardFarkas3435239014405",
+      "imports": [
+        "HardForms34352390144",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "b96ebbd025bfb2f144623f95f8992bf4997867509f588ec1469b11532b81b0d7"
+    },
+    {
+      "name": "HardClause34352390144x7",
+      "imports": [
+        "HardRaw34352390144",
+        "HardSAT34352390144",
+        "HardFarkas3435239014402",
+        "HardFarkas3435239014403",
+        "HardFarkas3435239014404",
+        "HardFarkas3435239014405"
+      ],
+      "sha256": "b617b5df12c799fcda5031bf10d0df621c5136525e8b87712a5646b302790ade"
+    },
+    {
+      "name": "HardFarkas3435239014406",
+      "imports": [
+        "HardForms34352390144",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "578b1fb1c0415c606793835e52eb844da9d603be696be5d73e044ca2b5584a2a"
+    },
+    {
+      "name": "HardFarkas3435239014407",
+      "imports": [
+        "HardForms34352390144",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "c7a4fd1f0dee8ce135b7c589b2cd45dd71692ad265dac41c497ee9898a5cec05"
+    },
+    {
+      "name": "HardFarkas3435239014408",
+      "imports": [
+        "HardForms34352390144",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "3841b066ac53ebee321ccb512ae8b90082812d18b4cdea46fff9df4f0fc66798"
+    },
+    {
+      "name": "HardFarkas3435239014409",
+      "imports": [
+        "HardForms34352390144",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "375c89401c194e0e2cd244be066fbccfb2335560ab2a02c0734d16ce015808ba"
+    },
+    {
+      "name": "HardFarkas3435239014410",
+      "imports": [
+        "HardForms34352390144",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "b90fa2e2ae909d35b46804557f7d53fb4d70cdad030e6383a24d9ba87e5bfa6e"
+    },
+    {
+      "name": "HardFarkas3435239014411",
+      "imports": [
+        "HardForms34352390144",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "b33dc51014ca58c7fe2c501f1af7f63b71604c6a94f459455e0c2cbfaaa57d26"
+    },
+    {
+      "name": "HardFarkas3435239014412",
+      "imports": [
+        "HardForms34352390144",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "f4d1652dcc7c27381c7c982a93085b059b149be1b25ab3ea14e07b7e2fff34be"
+    },
+    {
+      "name": "HardFarkas3435239014413",
+      "imports": [
+        "HardForms34352390144",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "019639b670dc1e30fefd5b2a2a3292a093272ce4517cee1691c3aed87ed43909"
+    },
+    {
+      "name": "HardFarkas3435239014414",
+      "imports": [
+        "HardForms34352390144",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "0bd6495d0c93755b961d1287ac55c861fcc3ecd8c5a14f40b54df733079e1b7b"
+    },
+    {
+      "name": "HardFarkas3435239014415",
+      "imports": [
+        "HardForms34352390144",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "f4fe2664fd3e8f8396d5b15345cdd60e2cc699aa85ec0fe8d7325bd6984edb3b"
+    },
+    {
+      "name": "HardClause34352390144x8",
+      "imports": [
+        "HardRaw34352390144",
+        "HardSAT34352390144",
+        "HardFarkas3435239014405",
+        "HardFarkas3435239014406",
+        "HardFarkas3435239014407",
+        "HardFarkas3435239014408",
+        "HardFarkas3435239014409",
+        "HardFarkas3435239014410",
+        "HardFarkas3435239014411",
+        "HardFarkas3435239014412",
+        "HardFarkas3435239014413",
+        "HardFarkas3435239014414",
+        "HardFarkas3435239014415"
+      ],
+      "sha256": "f13b9c768d5d74e236f36803f7c5f415411fa6fcfa007f826419e885872b8069"
+    },
+    {
+      "name": "HardFarkas3435239014416",
+      "imports": [
+        "HardForms34352390144",
+        "Mathlib.Tactic.LinearCombination"
+      ],
+      "sha256": "074fd719e4baa6c700f34a506b8dd3ba5bff4fe5ff2a11dd3fa8be4fedc296f8"
+    },
+    {
+      "name": "HardClause34352390144x9",
+      "imports": [
+        "HardRaw34352390144",
+        "HardSAT34352390144",
+        "HardFarkas3435239014415",
+        "HardFarkas3435239014416"
+      ],
+      "sha256": "c92f580d3006143c34f4c2edacbc25265ea3b4c3234693f4e94608eb3899b8c5"
+    },
+    {
+      "name": "HardKernel34352390144",
+      "imports": [
+        "HardClause34352390144x0",
+        "HardClause34352390144x1",
+        "HardClause34352390144x2",
+        "HardClause34352390144x3",
+        "HardClause34352390144x4",
+        "HardClause34352390144x5",
+        "HardClause34352390144x6",
+        "HardClause34352390144x7",
+        "HardClause34352390144x8",
+        "HardClause34352390144x9"
+      ],
+      "sha256": "7efd86c7650b676aa4cc7440f874bf3c6133cf6283e3c59590c23a919de76422"
+    },
+    {
+      "name": "HardRealInputs34352390144",
+      "imports": [
+        "HardInput34352390144",
+        "E827UpperHardCoordinates"
+      ],
+      "sha256": "abce3e3a1561989124072e7400d99bea97ed05569fe5446e7d3ee5e11cc5666b"
+    },
+    {
+      "name": "HardWindows34352390144",
+      "imports": [
+        "E827UpperPackedWindows",
+        "HardInput34352390144"
+      ],
+      "sha256": "c3a03fd12c38c499c268fe02db638443c32ef0da6fc9dd5170ebab7eed0ca3c3"
+    },
+    {
+      "name": "HardGeometric34352390144",
+      "imports": [
+        "HardKernel34352390144",
+        "HardRealInputs34352390144",
+        "HardWindows34352390144"
+      ],
+      "sha256": "7731ba3ff5c08d25c4ff16b606879f6b1b342c3f9f082c7846bb98400818808e"
+    },
+    {
+      "name": "Erdos827UpperBridge",
+      "imports": [
+        "Erdos827PlaneGeometry"
+      ],
+      "sha256": "1e15bfed34d4ef4b67f66ba493e90b38d3962f7e264e1a7160e175793195c542"
+    },
+    {
+      "name": "Erdos827UpperReduction",
+      "imports": [
+        "Erdos827UpperBridge",
+        "Erdos827ScoreBridge"
+      ],
+      "sha256": "21423b32e337b2a5cc2ebde8fce60890a151a2013b5d70d9f927df66f0e47525"
+    },
+    {
+      "name": "Erdos827HyperbolaSimilarity",
+      "imports": [
+        "Erdos827UpperReduction"
+      ],
+      "sha256": "f4024b09e3a6970ec166474faf25875eed488329fe5a20c89725b973af7450c6"
+    },
+    {
+      "name": "Erdos827TwelveLabels",
+      "imports": [
+        "Erdos827Defs"
+      ],
+      "sha256": "a545bbf1bca30b8d133a97b0b8565e5909fcda092990be17002fad48b5bb5a01"
+    },
+    {
+      "name": "Erdos827PaschCover",
+      "imports": [
+        "Erdos827Defs"
+      ],
+      "sha256": "f37d7b76c90ced4be5600d4791a7cf65beefb0a244ddb543ea85a9af237a1287"
+    },
+    {
+      "name": "Erdos827PaschExistence",
+      "imports": [
+        "Erdos827Defs"
+      ],
+      "sha256": "a6b2932c35b74504585396998fab3d82422e452d36c6926a6264d7692dddd0bf"
+    },
+    {
+      "name": "Erdos827TwelvePlane",
+      "imports": [
+        "Erdos827TwelveLabels",
+        "Erdos827PaschCover",
+        "Erdos827PaschExistence",
+        "Erdos827PlaneGeometry"
+      ],
+      "sha256": "66ce075c64c8872e8f9dcce84c0671ebfaad02fda7b8ecd486ba6c78d221a870"
+    },
+    {
+      "name": "Erdos827Thirteen",
+      "imports": [
+        "E827UpperOrderGlobalReal",
+        "HardGeometric34293612544",
+        "HardGeometric34327166976",
+        "HardGeometric34327199744",
+        "HardGeometric34343976960",
+        "HardGeometric34352390144",
+        "Erdos827HyperbolaSimilarity",
+        "Erdos827TwelvePlane"
+      ],
+      "sha256": "3c508744cb17bfaf942b33f8c1edc4af770a818a208d75356b2ca85de2fd9084"
+    }
+  ]
+}
